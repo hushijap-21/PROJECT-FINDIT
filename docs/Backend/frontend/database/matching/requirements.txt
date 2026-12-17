@@ -1,0 +1,12 @@
+
+streamlit
+fastapi
+uvicorn
+python-multipart
+pydantic
+scikit-learn
+pandas
+numpy
+sentence-transformers
+Pillow
+python-dotenv
